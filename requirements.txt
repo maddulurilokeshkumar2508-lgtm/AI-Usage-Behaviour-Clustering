@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+scipy
+streamlit
+plotlypandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+scipy
+streamlit
+plotly
