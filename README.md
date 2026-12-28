@@ -94,3 +94,21 @@ observed differences between the identified user groups.
 
 ## Author
 Madduluri Lokesh Kumar
+
+## Dataset Citation and License
+
+Kumar, Abhijeet (2026), "AI Tools and Technology Trends",
+Mendeley Data, V1, doi: 10.17632/wphjf9t7bv.1.
+
+Dataset Source:
+https://doi.org/10.17632/wphjf9t7bv.1
+
+License: Creative Commons Attribution 4.0 International
+(CC BY 4.0).
+
+https://creativecommons.org/licenses/by/4.0/
+
+The original dataset was modified through data cleaning,
+one-hot encoding, clustering and cluster labelling.
+
+Credit for the original dataset belongs to Abhijeet Kumar.

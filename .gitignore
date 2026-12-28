@@ -6,4 +6,3 @@ venv/
 .streamlit/secrets.toml
 datasets/
 results/clustered_ai_users.csv
-results/final_clustered_users.csv
